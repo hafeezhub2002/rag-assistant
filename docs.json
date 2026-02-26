@@ -1,0 +1,17 @@
+[
+  {
+    "id": "1",
+    "title": "Refund Policy",
+    "content": "Customers can request a full refund within 30 days of purchase if the product is unused."
+  },
+  {
+    "id": "2",
+    "title": "Password Reset",
+    "content": "Users can reset their password from Settings > Security by clicking 'Forgot Password'."
+  },
+  {
+    "id": "3",
+    "title": "Leave Policy",
+    "content": "Employees receive 20 paid leave days per year including sick leave and casual leave."
+  }
+]
